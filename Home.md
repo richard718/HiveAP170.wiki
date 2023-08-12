@@ -9,3 +9,5 @@ Useful Links
 * [hacking-the-hive](https://research.aurainfosec.io/pentest/hacking-the-hive)
 * [aerohacking](https://github.com/hall757/aerohacking)
 * [aerohive-keygen](https://github.com/NHAS/aerohive-keygen)
+
+*[CVE-2023-35803](https://research.aurainfosec.io/pentest/bee-yond-capacity)
