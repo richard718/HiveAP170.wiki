@@ -10,4 +10,4 @@ Useful Links
 * [aerohacking](https://github.com/hall757/aerohacking)
 * [aerohive-keygen](https://github.com/NHAS/aerohive-keygen)
 
-*[CVE-2023-35803](https://research.aurainfosec.io/pentest/bee-yond-capacity)
+* [CVE-2023-35803](https://research.aurainfosec.io/pentest/bee-yond-capacity)
