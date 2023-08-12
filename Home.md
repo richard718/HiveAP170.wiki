@@ -2,10 +2,10 @@ Welcome to the HiveAP170 wiki!
 
 Useful Links
 
-https://openwrt.org/toh/aerohive/start 
-https://www.router-reset.com/info/Aerohive/HiveAP-170
+[OpenWRT](https://openwrt.org/toh/aerohive/start)
+[www.router-reset.com](https://www.router-reset.com/info/Aerohive/HiveAP-170)
 
-https://gist.github.com/samdoran/6bb5a37c31a738450c04150046c1c039#file-aerohive-md 
-https://research.aurainfosec.io/pentest/hacking-the-hive 
-https://github.com/hall757/aerohacking 
-https://github.com/NHAS/aerohive-keygen
+[Configuring Aerohive access points using the CLI(https://gist.github.com/samdoran/6bb5a37c31a738450c04150046c1c039#file-aerohive-md)
+[hacking-the-hive](https://research.aurainfosec.io/pentest/hacking-the-hive)
+[aerohacking](https://github.com/hall757/aerohacking)
+[aerohive-keygen](https://github.com/NHAS/aerohive-keygen)
